@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+pyarrow
+fastparquet
+jupyter
+shap>=0.45
+optuna>=3.6
+joblib
